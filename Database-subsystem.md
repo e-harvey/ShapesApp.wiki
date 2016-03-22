@@ -2,7 +2,7 @@ The database is responsible for storing the user's most recent high score.  This
 
 
 # Activity diagram for a given client attempting to access the database #
-![Database subsystem.png](https://bitbucket.org/repo/8dp6Ro/images/4090489019-Database%20subsystem.png)
+![](https://www.cs.nmt.edu/~eharvey/Database%20subsystem.png)
 
 # Entity relation diagram depicting the entities and their relations among one another #
-![ShapesApp ER Diagram.png](https://bitbucket.org/repo/8dp6Ro/images/496039443-ShapesApp%20ER%20Diagram.png)
+![](https://www.cs.nmt.edu/~eharvey/ShapesApp%20ER%20Diagram.png)
