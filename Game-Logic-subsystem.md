@@ -1,5 +1,5 @@
 # Activity Diagram #
-![ShapesApp GameLogic.png](https://bitbucket.org/repo/8dp6Ro/images/679694255-ShapesApp%20GameLogic.png)
+![](https://www.cs.nmt.edu/~eharvey/ShapesApp%20GameLogic.png)
 
 This diagram describes the overall logic behind the game itself. The diagram is generic and does not depict the specific interactions of the Shapes App. Those specific interactions will be explained below along with the diagram.
 
