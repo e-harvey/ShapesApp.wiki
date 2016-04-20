@@ -1,1 +1,1 @@
-https://www.cs.nmt.edu/~eharvey/shapes%20diagrams/subsystem%20dependency%20diagram.png
+![](https://www.cs.nmt.edu/~eharvey/shapes%20diagrams/subsystem%20dependency%20diagram.png)
