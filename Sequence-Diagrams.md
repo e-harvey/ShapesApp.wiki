@@ -1,1 +1,1 @@
-[]!(https://www.cs.nmt.edu/~eharvey/shapes%20diagrams/Sequence%20Diagrams.png)
+![](https://www.cs.nmt.edu/~eharvey/shapes%20diagrams/Sequence%20Diagrams.png)
