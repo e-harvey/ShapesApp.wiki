@@ -4,3 +4,6 @@ We are motivated to provide an application available to the general public on th
 
 ## ShapesApp game play demo
 [ShapesAppDemo](https://shapes.evanharvey.net/demo.mp4)
+
+## ShapesApp release apk
+[ShapesAppReleaseApk](https://shapes.evanharvey.net/ShapesApp-release.apk)
