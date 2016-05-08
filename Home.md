@@ -7,3 +7,6 @@ We are motivated to provide an application available to the general public on th
 
 ## ShapesApp release apk
 [ShapesAppReleaseApk](https://shapes.evanharvey.net/ShapesApp-release.apk)
+
+## ShapesApp Documentation
+[ShapesAppDemo](https://shapes.evanharvey.net)
