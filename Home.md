@@ -9,4 +9,4 @@ We are motivated to provide an application available to the general public on th
 [ShapesApp Release Apk](https://shapes.evanharvey.net/ShapesApp-release.apk)
 
 ## ShapesApp Documentation
-[Shapes Documentation](https://shapes.evanharvey.net)
+[ShapesApp Documentation](https://shapes.evanharvey.net)
