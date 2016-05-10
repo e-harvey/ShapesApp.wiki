@@ -7,10 +7,10 @@ If you want to install Shapes, turn on allow install from unknown sources in you
 
 ![](https://www.cs.nmt.edu/~eharvey/ShapesAppQRCode.png)
 
+[ShapesApp Release Apk](https://shapes.evanharvey.net/ShapesApp-release.apk)
+
 ## ShapesApp Game Play Demo
 [ShapesApp Demo](https://shapes.evanharvey.net/demo.mp4)
 
 ## ShapesApp Documentation
 [ShapesApp Documentation](https://shapes.evanharvey.net)
-
-[ShapesApp Release Apk](https://shapes.evanharvey.net/ShapesApp-release.apk)
