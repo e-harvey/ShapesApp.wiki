@@ -4,6 +4,7 @@ We are motivated to provide an application available to the general public on th
 
 ## ShapesApp Realease APK
 If you want to install Shapes, turn on allow install from unknown sources in your android settings and scan the following QR code.
+
 ![](https://www.cs.nmt.edu/~eharvey/ShapesAppQRCode.png)
 
 ## ShapesApp Game Play Demo
