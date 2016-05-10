@@ -12,4 +12,5 @@ If you want to install Shapes, turn on allow install from unknown sources in you
 
 ## ShapesApp Documentation
 [ShapesApp Documentation](https://shapes.evanharvey.net)
+
 [ShapesApp Release Apk](https://shapes.evanharvey.net/ShapesApp-release.apk)
