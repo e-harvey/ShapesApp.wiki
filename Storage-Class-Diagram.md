@@ -1,1 +1,1 @@
-![](https://www.cs.nmt.edu/~eharvey/shapes%20diagrams/ShapesStorageClassDiagram.png)
+![](https://www.cs.nmt.edu/~eharvey/storage.shapes.jpg)
